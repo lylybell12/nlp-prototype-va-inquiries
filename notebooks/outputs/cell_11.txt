@@ -1,0 +1,99 @@
+
+=== Data Analysis (Sample Size: 50,000) ===
+Missing Values Pre:
+iris_description             2072
+iris_inquirycategoryname     2072
+iris_inquirytopicname        2072
+iris_inquirysubtopicname    39220
+dtype: int64
+<command-8894150067550667>:21: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df_clean['iris_description_cleaned'] = df_clean['iris_description'].apply(clean_text)
+Rows before cleaning: 50000
+Rows after cleaning: 47928
+<command-8894150067550667>:30: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df['iris_description_cleaned'] = df['iris_description'].apply(clean_text)
+
+=== Data Analysis (Sample Size: 47,928) ===
+
+Missing Values Post:
+iris_description                0
+iris_inquirycategoryname        0
+iris_inquirytopicname           0
+iris_inquirysubtopicname    37148
+iris_description_cleaned        0
+dtype: int64
+
+Category Imbalance:
+Most common: Education (Ch.30, 33, 35, 1606, etc. & Work Study) (47.4%)
+Least common: VA Center for Minority Veterans (0.0%)
+Imbalance ratio: 1419.4:1
+
+Top 5 Categories:
+Education (Ch.30, 33, 35, 1606, etc. & Work Study)    22711
+Compensation (Service-Connected Bens)                 12956
+VA Health Care                                         3649
+Appeals of Denied Claims                               2101
+Veteran Affairs  - Debt                                1739
+Name: iris_inquirycategoryname, dtype: int64
+
+Bottom 5 Categories:
+Burial & Memorial Benefits (NCA)            270
+Benefits Issues Outside the US              130
+Fiduciary Program (Guardians/Custodians)     77
+Women Veterans' Issues                       48
+VA Center for Minority Veterans              16
+Name: iris_inquirycategoryname, dtype: int64
+
+Topics per Category:
+iris_inquirycategoryname
+Education (Ch.30, 33, 35, 1606, etc. & Work Study)         17
+Veteran Affairs  - Debt                                    10
+Life Insurance                                             10
+VA Health Care                                              9
+Home Loan Guaranty/All VA Mortgage Issues                   8
+Survivor Benefits                                           6
+Burial & Memorial Benefits (NCA)                            6
+Compensation (Service-Connected Bens)                       6
+Pension (Non-Service-Connected Bens)                        5
+Women Veterans' Issues                                      5
+Veteran Readiness and Employment                            4
+Technical, Password and Access Problems                     3
+Fiduciary Program (Guardians/Custodians)                    3
+Appeals of Denied Claims                                    3
+Benefits Issues Outside the US                              2
+VA Center for Minority Veterans                             2
+Defense Enrollment Eligibility Reporting System (DEERS)     2
+Veteran Identification Card (VIC)                           2
+Name: iris_inquirytopicname, dtype: int64
+
+=== Text Analysis ===
+<command-8894150067550667>:62: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df['text_length'] = df['iris_description'].str.len()
+
+Text Length Stats:
+count    47928.000000
+mean       289.553539
+std        361.056031
+min          2.000000
+25%         95.000000
+50%        193.000000
+75%        357.000000
+max       6320.000000
+Name: text_length, dtype: float64
+
+=== Unique Value Counts ===
+Unique categories: 18
+Unique topics: 100
+Unique subtopics: 31

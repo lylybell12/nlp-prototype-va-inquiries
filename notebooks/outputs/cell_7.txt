@@ -1,0 +1,46 @@
+Container path: abfss://dataverse-vaveftprod-orge5120c9e@vac21dlsvdwsouthprod01.dfs.core.usgovcloudapi.net
+Manifest path: abfss://dataverse-vaveftprod-orge5120c9e@vac21dlsvdwsouthprod01.dfs.core.usgovcloudapi.net/model.json
+File path: abfss://dataverse-vaveftprod-orge5120c9e@vac21dlsvdwsouthprod01.dfs.core.usgovcloudapi.net/iris_inquiry/Snapshot/
+Read CSV
+Reading from manifestPath abfss://dataverse-vaveftprod-orge5120c9e@vac21dlsvdwsouthprod01.dfs.core.usgovcloudapi.net/model.json
+Read manifest
+Collected manifest
+Acquired thisModelJsonTD
+Acquired distinctDataTypes
+Asserted all data types covered
+Loaded schema for iris_inquiry from model.json (253 columns)
+Got schema
+Filtering for completed inquiries...
+
+=== Detailed Analysis of Potentially Misclassified Categories ===
+
+Analyzing category: Health care (Count: 507,465)
+
+
+Analyzing category: Disability compensation (Count: 1,449,638)
+
+
+Analyzing category: Women's health services (Count: 6)
+
+
+Analyzing category: CHAMPVA benefits (Count: 5)
+
+
+Analyzing category: Work Study (Count: 15)
+
+
+Analyzing category: Claim status (Count: 15)
+
+
+Analyzing category: GI Bill (Count: 7,911,785)
+
+
+Analyzing category: Post-9/11 GI Bill (Count: 25)
+
+
+Analyzing category: Post-9/11 GI Bill (Chapter 33) (Count: 5) ....
+
+
+Total rows with potentially misclassified categories: 11,319,577
+
+=== Topics That Appear Under Multiple Categories ===
